@@ -1,5 +1,5 @@
 {
- "verificado_em": "31/10/2026",
+ "verificado_em": "30/11/2026",
  "fonte": "ANP - Síntese Semanal de Preços dos Combustíveis",
  "semanas": [
   {
@@ -261,6 +261,151 @@
     "etanol": 4.11,
     "diesel_s10": 7.32,
     "glp": 114.98
+   }
+  },
+  {
+   "edicao": 44,
+   "inicio": "25/10/2026",
+   "fim": "31/10/2026",
+   "sao_luis": {
+    "gasolina": 6.31,
+    "etanol": 4.72,
+    "diesel_s10": 7.36,
+    "glp": 137.36
+   },
+   "teresina": {
+    "gasolina": 6.73,
+    "etanol": 4.82,
+    "diesel_s10": 7.76,
+    "glp": 107.74
+   },
+   "cuiaba": {
+    "gasolina": 6.93,
+    "etanol": 4.16,
+    "diesel_s10": 7.59,
+    "glp": 123.49
+   },
+   "brasil": {
+    "gasolina": 6.48,
+    "etanol": 4.13,
+    "diesel_s10": 7.31,
+    "glp": 115.13
+   }
+  },
+  {
+   "edicao": 45,
+   "inicio": "01/11/2026",
+   "fim": "07/11/2026",
+   "sao_luis": {
+    "gasolina": 6.21,
+    "etanol": 4.73,
+    "diesel_s10": 7.34,
+    "glp": 137.4
+   },
+   "teresina": {
+    "gasolina": 6.74,
+    "etanol": 4.79,
+    "diesel_s10": 7.69,
+    "glp": 112.49
+   },
+   "cuiaba": {
+    "gasolina": 6.91,
+    "etanol": 4.1,
+    "diesel_s10": 7.51,
+    "glp": 126.1
+   },
+   "brasil": {
+    "gasolina": 6.47,
+    "etanol": 4.15,
+    "diesel_s10": 7.3,
+    "glp": 115.21
+   }
+  },
+  {
+   "edicao": 46,
+   "inicio": "08/11/2026",
+   "fim": "14/11/2026",
+   "sao_luis": {
+    "gasolina": 6.28,
+    "etanol": 4.7,
+    "diesel_s10": 7.38,
+    "glp": 137.4
+   },
+   "teresina": {
+    "gasolina": 6.69,
+    "etanol": 4.84,
+    "diesel_s10": 7.72,
+    "glp": 110.78
+   },
+   "cuiaba": {
+    "gasolina": 6.93,
+    "etanol": 4.26,
+    "diesel_s10": 7.51,
+    "glp": 124.87
+   },
+   "brasil": {
+    "gasolina": 6.48,
+    "etanol": 4.25,
+    "diesel_s10": 7.29,
+    "glp": 115.33
+   }
+  },
+  {
+   "edicao": 47,
+   "inicio": "15/11/2026",
+   "fim": "21/11/2026",
+   "sao_luis": {
+    "gasolina": 6.19,
+    "etanol": 4.72,
+    "diesel_s10": 7.24,
+    "glp": 137.97
+   },
+   "teresina": {
+    "gasolina": 6.65,
+    "etanol": 4.76,
+    "diesel_s10": 7.68,
+    "glp": 111.08
+   },
+   "cuiaba": {
+    "gasolina": 6.89,
+    "etanol": 4.23,
+    "diesel_s10": 7.28,
+    "glp": 124.43
+   },
+   "brasil": {
+    "gasolina": 6.47,
+    "etanol": 4.29,
+    "diesel_s10": 7.26,
+    "glp": 115.29
+   }
+  },
+  {
+   "edicao": 48,
+   "inicio": "22/11/2026",
+   "fim": "28/11/2026",
+   "sao_luis": {
+    "gasolina": 6.22,
+    "etanol": 4.82,
+    "diesel_s10": 7.39,
+    "glp": 137.4
+   },
+   "teresina": {
+    "gasolina": 6.68,
+    "etanol": 4.83,
+    "diesel_s10": 7.68,
+    "glp": 111.3
+   },
+   "cuiaba": {
+    "gasolina": 6.92,
+    "etanol": 4.25,
+    "diesel_s10": 7.37,
+    "glp": 124.86
+   },
+   "brasil": {
+    "gasolina": 6.47,
+    "etanol": 4.32,
+    "diesel_s10": 7.25,
+    "glp": 115.58
    }
   }
  ]
