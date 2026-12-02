@@ -380,8 +380,14 @@ function enter() {
   $('mMenu').onclick = () => { const o = $('app').classList.toggle('menu-open'); $('mMenuTxt').textContent = o ? 'Fechar' : 'Menu'; };
   show(location.hash.slice(1), false);
 }
+/* RDV: a data de término acompanha sempre a data da última despesa lançada (script acrescentado ao painel) */
+const RDV_AUTOFIM = '<script>' + "(function () {\n  /* RDV: a data de t\u00e9rmino acompanha sempre a data da \u00faltima despesa lan\u00e7ada */\n  var pd = function (s) { var m = /^(\\d{2})\\/(\\d{2})\\/(\\d{4})$/.exec(String(s || '').trim()); return m ? +(m[3] + m[2] + m[1]) : 0; };\n  var fmt = function (n) { var s = String(n); return s.slice(6, 8) + '/' + s.slice(4, 6) + '/' + s.slice(0, 4); };\n  function ajusta() {\n    try {\n      var f = document.getElementById('f_dFim'); if (!f || f.readOnly || f.disabled) return;\n      var max = 0;\n      document.querySelectorAll('.a-data input').forEach(function (i) { var v = pd(i.value); if (v > max) max = v; });\n      if (!max) return;\n      var alvo = fmt(max);\n      if (f.value !== alvo && document.activeElement !== f) { f.value = alvo; f.dispatchEvent(new Event('input', { bubbles: true })); }\n    } catch (e) {}\n  }\n  var t = null;\n  var agenda = function (e) { if (e && e.target && e.target.id === 'f_dFim') return; clearTimeout(t); t = setTimeout(ajusta, 400); };\n  document.addEventListener('input', agenda, true);\n  document.addEventListener('change', agenda, true);\n  document.addEventListener('click', agenda, true);\n  setInterval(ajusta, 3000);\n  setTimeout(ajusta, 1500);\n})();\n" + '<\/script>';
 async function panelHtml(k) {
-  if (!S.html[k]) S.html[k] = dec.decode(await unseal(await aesKey(S.keys[k]), TABS[k]));
+  if (!S.html[k]) {
+    let h = dec.decode(await unseal(await aesKey(S.keys[k]), TABS[k]));
+    if (k === 'rdv') { const i = h.toLowerCase().lastIndexOf('</body>'); h = i >= 0 ? h.slice(0, i) + RDV_AUTOFIM + h.slice(i) : h + RDV_AUTOFIM; }
+    S.html[k] = h;
+  }
   return S.html[k];
 }
 /* Abas em manutenção: mostram a página de manutenção no lugar do painel (o master pode abrir mesmo assim) */
